@@ -25,9 +25,9 @@ In analytics it is survey and retail data, and the output is a model and a dashb
 
 ### Tools
 
-**Analytics:** Power BI, DAX, Power Query, Python, pandas, scikit-learn, SQL, Streamlit, Plotly
-**Security:** Sigma, Splunk SPL, Sentinel KQL, Sysmon, MITRE ATT&CK, pytest, GitHub Actions
-**Other:** PostgreSQL, TypeScript, Next.js, Docker, Git
+- **Analytics:** Power BI, DAX, Power Query, Python, pandas, scikit-learn, SQL, Streamlit, Plotly
+- **Security:** Sigma, Splunk SPL, Sentinel KQL, Sysmon, MITRE ATT&CK, pytest, GitHub Actions
+- **Other:** PostgreSQL, TypeScript, Next.js, Docker, Git
 
 ---
 
